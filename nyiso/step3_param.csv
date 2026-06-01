@@ -1,0 +1,2 @@
+periods,time_resolution_minutes,default_branch_limit_mw,load_shed_penalty,renewable_spill_penalty,redispatch_cost_factor,reserve_requirement_up_mw,reserve_requirement_down_mw,renewable_budget_pairs,ccg_max_iterations,ccg_tolerance,case_name,base_renewable_mode,base_checkpoint_pattern,robust_renewable_modes,robust_checkpoint_patterns,checkpoint_injection_duration_periods
+96,15,8000,10000,200,0.12,1500,1500,0,10,1e-06,nyiso_v2_5dc_clean,nominal,baseline,"nominal,high,low","baseline,earliest,latest,max_drop",2

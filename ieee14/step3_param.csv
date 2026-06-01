@@ -1,0 +1,2 @@
+periods,time_resolution_minutes,default_branch_limit_mw,load_shed_penalty,renewable_spill_penalty,redispatch_cost_factor,reserve_requirement_up_mw,reserve_requirement_down_mw,renewable_budget_pairs,ccg_max_iterations,ccg_tolerance,case_name,base_renewable_mode,base_checkpoint_pattern,robust_renewable_modes,robust_checkpoint_patterns,checkpoint_injection_duration_periods
+96.0,15.0,180.0,10000.0,60.0,0.12,100.0,100.0,18.0,50.0,1e-06,case14_ai4_clean,nominal,baseline,"nominal,high,low","baseline,earliest,latest,max_drop",

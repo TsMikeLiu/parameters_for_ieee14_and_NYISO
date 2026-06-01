@@ -1,0 +1,5 @@
+item,old,new
+gen2_wind_capacity_mw,150.0,250.0
+gen4_wind_capacity_mw,130.0,200.0
+gen1_pmin_mw,40.0,90.0
+gen3_pmin_mw,20.0,90.0

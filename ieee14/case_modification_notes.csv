@@ -1,0 +1,6 @@
+item,value
+source_case,python_matlab_aligned/experiments/case14_4dc_checkpoint_stress_params/input_case_tr1_load2_wind250_200_pmin90
+removed_training_aidc,TR2
+removed_training_clusters,"PT5,PT6,PT7,PT8"
+ordinary_load_multiplier_scale,2.0
+renewable_profile,two wind profiles inherited from input_case

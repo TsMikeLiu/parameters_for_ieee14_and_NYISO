@@ -1,0 +1,2 @@
+periods,time_resolution_minutes,default_branch_limit_mw,case_name,reserve_requirement_up_mw,reserve_requirement_down_mw,include_workload_baseline_vertex,workload_vertex_target_scale
+96.0,15.0,180.0,case14_ai4_clean,100.0,100.0,,

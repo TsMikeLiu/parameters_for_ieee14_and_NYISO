@@ -1,0 +1,2 @@
+periods,time_resolution_minutes,power_penalty_weight,case_name,pt_profile,post_profile,infer_profile,remote_rt_penalty,remote_lt_penalty
+96.0,15.0,0.0,case14_ai4_clean,pt_mpt_13b_sm,ft_llama_8b_p3,infer_llama_8b_32g,,

@@ -1,0 +1,17 @@
+category,item,value
+storage,bus,8
+storage,P_charge_max_MW,50
+storage,P_discharge_max_MW,50
+storage,E_min_MWh,40
+storage,E_max_MWh,160
+storage,E_init_MWh,100
+renewable,gen2_Pmax_MW,250
+renewable,gen4_Pmax_MW,200
+renewable,stress_window_periods,56-64
+checkpoint,aligned_clusters_at_period_60,"PT1,PT2,PT3"
+checkpoint,candidate_window,period 59-61 for aligned events
+objective,renewable_spill_penalty,60
+storage,E_capacity_nominal_MWh,200
+storage,SOC_min_pu,0.2
+storage,SOC_max_pu,0.8
+storage,SOC_init_pu,0.5
